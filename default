@@ -655,6 +655,18 @@ proxy-groups!:
       - 🌐 其它地区
       - DIRECT
 
+  - name: ♊ Gemini
+    type: select
+    proxies:
+      - ⚡ 自动选择
+      - 🇭🇰 香港节点
+      - 🇯🇵 日本节点
+      - 🇹🇼 台湾节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🌐 其它地区
+      - DIRECT
+
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -722,7 +734,7 @@ rules!:
   - GEOSITE,onedrive,🚀 节点选择
   - GEOSITE,openai,🤖 OPENAI
   - GEOSITE,anthropic,🇯🇵 日本节点
-  - GEOSITE,google-gemini,🇯🇵 日本节点
+  - GEOSITE,google-gemini,♊ Gemini
   - GEOSITE,roblox,🚀 节点选择
   - GEOSITE,youtube,🌍 国外媒体
 
