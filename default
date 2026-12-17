@@ -679,6 +679,18 @@ proxy-groups!:
       - 🌐 其它地区
       - DIRECT
 
+  - name: 🎮 罗布乐思
+    type: select
+    proxies:
+      - ⚡ 自动选择
+      - 🇭🇰 香港节点
+      - 🇯🇵 日本节点
+      - 🇹🇼 台湾节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🌐 其它地区
+      - DIRECT
+
   # ----------------- 按常见地区自动分类分组 -----------------
   # 利用 include-all-proxies + filter 正则筛选节点名称，免去手动维护
   - name: 🇭🇰 香港节点
@@ -735,7 +747,7 @@ rules!:
   - GEOSITE,openai,🤖 OPENAI
   - GEOSITE,anthropic,🇯🇵 日本节点
   - GEOSITE,google-gemini,♊ Gemini
-  - GEOSITE,roblox,🚀 节点选择
+  - GEOSITE,roblox,🎮 罗布乐思
   - GEOSITE,youtube,🌍 国外媒体
 
   - GEOSITE,category-ads-all,REJECT
