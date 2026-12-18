@@ -743,11 +743,16 @@ rules!:
   - DOMAIN-SUFFIX,bambulab.com,DIRECT
   - DOMAIN-SUFFIX,bambulab.cn,DIRECT
 
+  - GEOSITE,roblox,🎮 罗布乐思
+  - IP-CIDR,128.116.0.0/17,🎮 罗布乐思,no-resolve
+  - IP-CIDR,205.201.62.0/24,🎮 罗布乐思,no-resolve
+  # 如果你用的是 mihomo (Clash Meta) 内核，也可以直接用 ASN 规则覆盖更全：
+  #- IP-ASN,22697,🎮 罗布乐思,no-resolve
+
   - GEOSITE,onedrive,🚀 节点选择
   - GEOSITE,openai,🤖 OPENAI
   - GEOSITE,anthropic,🇯🇵 日本节点
   - GEOSITE,google-gemini,♊ Gemini
-  - GEOSITE,roblox,🎮 罗布乐思
   - GEOSITE,youtube,🌍 国外媒体
 
   - GEOSITE,category-ads-all,REJECT
